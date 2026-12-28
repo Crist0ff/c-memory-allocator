@@ -1,0 +1,4 @@
+.idea/
+cmake-build-debug/
+custom_unistd.h
+memmanager.c
